@@ -1,0 +1,152 @@
+{
+  "base": "https://baradaranebabaei.ir",
+  "ok": true,
+  "whoami": {
+    "ok": true,
+    "user": null,
+    "roles": [
+      "administrator"
+    ],
+    "plugin_version": null,
+    "version": "2.2.6"
+  },
+  "rankMathProductSnippetBefore": "off",
+  "rankMathProductSnippetAfter": "off",
+  "hubLinksUpdated": [],
+  "hubLinkErrors": [],
+  "purge": {
+    "ok": true,
+    "message": null,
+    "error": null
+  },
+  "productProbeSamples": [
+    {
+      "id": 3182,
+      "title": "دوچرخه ریبوک سایز 26 (Reebok)",
+      "url": "https://baradaranebabaei.ir/product/%d8%af%d9%88%da%86%d8%b1%d8%ae%d9%87-%d8%b1%db%8c%d8%a8%d9%88%da%a9-%d8%b3%d8%a7%db%8c%d8%b2-26-reebok-2/",
+      "status": 200,
+      "productNodes": 0,
+      "invalidNodes": 0
+    },
+    {
+      "id": 2548,
+      "title": "دوچرخه جاینت 27.5 (GIANT)",
+      "url": "https://baradaranebabaei.ir/product/%d8%af%d9%88%da%86%d8%b1%d8%ae%d9%87-%d8%ac%d8%a7%db%8c%d9%86%d8%aa-27-5-giant/",
+      "status": 200,
+      "productNodes": 0,
+      "invalidNodes": 0
+    },
+    {
+      "id": 2560,
+      "title": "دوچرخه جاینت سایز 29 (GIANT)",
+      "url": "https://baradaranebabaei.ir/product/%d8%af%d9%88%da%86%d8%b1%d8%ae%d9%87-%d8%ac%d8%a7%db%8c%d9%86%d8%aa-%d8%b3%d8%a7%db%8c%d8%b2-29/",
+      "status": 200,
+      "productNodes": 0,
+      "invalidNodes": 0
+    },
+    {
+      "id": 3251,
+      "title": "موتور سیکلت شوکا 130",
+      "url": "https://baradaranebabaei.ir/product/%d9%85%d9%88%d8%aa%d9%88%d8%b1-%d8%b3%db%8c%da%a9%d9%84%d8%aa-%d8%b4%d9%88%da%a9%d8%a7-130/",
+      "status": 200,
+      "productNodes": 0,
+      "invalidNodes": 0
+    },
+    {
+      "id": 2588,
+      "title": "موتورسیکلت تریل فلات پرواز",
+      "url": "https://baradaranebabaei.ir/product/%d9%85%d9%88%d8%aa%d9%88%d8%b1%d8%b3%db%8c%da%a9%d9%84%d8%aa-%d8%aa%d8%b1%db%8c%d9%84-%d9%81%d9%84%d8%a7%d8%aa-%d9%be%d8%b1%d9%88%d8%a7%d8%b2/",
+      "status": 200,
+      "productNodes": 0,
+      "invalidNodes": 0
+    },
+    {
+      "id": 3313,
+      "title": "موتورسیکلت طرح کلیک برمودا 150 رادیاتوردار",
+      "url": "https://baradaranebabaei.ir/product/%d9%85%d9%88%d8%aa%d9%88%d8%b1%d8%b3%db%8c%da%a9%d9%84%d8%aa-%d8%b7%d8%b1%d8%ad-%da%a9%d9%84%db%8c%da%a9-%d8%a8%d8%b1%d9%85%d9%88%d8%af%d8%a7-150-%d8%b1%d8%a7%d8%af%db%8c%d8%a7%d8%aa%d9%88%d8%b1%d8%af/",
+      "status": 200,
+      "productNodes": 0,
+      "invalidNodes": 0
+    },
+    {
+      "id": 3301,
+      "title": "موتورسیکلت هدی طرح آیروکس 155",
+      "url": "https://baradaranebabaei.ir/product/%d9%85%d9%88%d8%aa%d9%88%d8%b1%d8%b3%db%8c%da%a9%d9%84%d8%aa-%d9%87%d8%af%db%8c-%d8%b7%d8%b1%d8%ad-%d8%a2%db%8c%d8%b1%d9%88%da%a9%d8%b3-155/",
+      "status": 200,
+      "productNodes": 0,
+      "invalidNodes": 0
+    },
+    {
+      "id": 3272,
+      "title": "موتور سیکلت پرواز 200",
+      "url": "https://baradaranebabaei.ir/product/%d9%85%d9%88%d8%aa%d9%88%d8%b1-%d8%b3%db%8c%da%a9%d9%84%d8%aa-%d9%be%d8%b1%d9%88%d8%a7%d8%b2-200-%d8%a7%d8%b5%d9%81%d9%87%d8%a7%d9%86/",
+      "status": 200,
+      "productNodes": 0,
+      "invalidNodes": 0
+    },
+    {
+      "id": 2584,
+      "title": "موتورسیکلت لیفان 250 KPS",
+      "url": "https://baradaranebabaei.ir/product/%d9%85%d9%88%d8%aa%d9%88%d8%b1%d8%b3%db%8c%da%a9%d9%84%d8%aa-%d9%84%db%8c%d9%81%d8%a7%d9%86-250-kps/",
+      "status": 200,
+      "productNodes": 0,
+      "invalidNodes": 0
+    },
+    {
+      "id": 3340,
+      "title": "طرح وسپا دینو فیدل 200",
+      "url": "https://baradaranebabaei.ir/?post_type=product&p=3340",
+      "status": 404,
+      "productNodes": 0,
+      "invalidNodes": 0
+    }
+  ],
+  "productProbeInvalidCount": 0,
+  "productProbeInvalid": [],
+  "systemPageProbe": [
+    {
+      "url": "https://baradaranebabaei.ir/cart/",
+      "status": 200,
+      "location": "https://baradaranebabaei.ir/cart/",
+      "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://baradaranebabaei.ir/checkout/",
+      "status": 302,
+      "location": "https://baradaranebabaei.ir/cart/",
+      "robots": ""
+    },
+    {
+      "url": "https://baradaranebabaei.ir/my-account/",
+      "status": 200,
+      "location": "https://baradaranebabaei.ir/my-account/",
+      "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "url": "https://baradaranebabaei.ir/feed/",
+      "status": 200,
+      "location": "https://baradaranebabaei.ir/feed/",
+      "robots": ""
+    },
+    {
+      "url": "https://baradaranebabaei.ir/wp-login.php",
+      "status": 200,
+      "location": "https://baradaranebabaei.ir/wp-login.php",
+      "robots": "max-image-preview:large, noindex, noarchive"
+    }
+  ],
+  "hubLive": [
+    {
+      "url": "https://baradaranebabaei.ir/خرید-اقساطی/",
+      "status": 200,
+      "hasMarker": false,
+      "hasMotorcycleCat": false
+    },
+    {
+      "url": "https://baradaranebabaei.ir/شرایط-اقساط/",
+      "status": 404,
+      "hasMarker": false,
+      "hasMotorcycleCat": false
+    }
+  ]
+}

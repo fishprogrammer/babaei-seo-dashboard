@@ -16,10 +16,10 @@ window.BABAEI_SEO = {
     "manager": "تیم SEO",
     "phase": 3,
     "phaseLabel": "فاز ۳ — آذر: خوشه محصول + P1",
-    "updatedAtFa": "2026/11/25",
-    "updatedAt": "2026-11-25T12:50:00+03:30",
+    "updatedAtFa": "2026/12/05",
+    "updatedAt": "2026-12-05T16:45:00+03:30",
     "agentsCount": 20,
-    "workplanNote": "GSC live ۲۵/۱۱ · 6.99K کلیک · 120K نمایش · Indexed 167 · CTR gap دم‌قسط/شوکا"
+    "workplanNote": "GSC ۰۵/۱۲ · Indexed 182 / Not 75 · Product Invalid 11 (LD پاک لایو) · cart/account noindex · ریدایرکت شرایط-اقساط"
   },
   "score": {
     "overall": 76,
@@ -1744,6 +1744,8 @@ window.BABAEI_SEO = {
     ]
   },
   "notes": [
+    "GSC ingest 2026/12/05 — Indexed 182 / Not 75 · Product Invalid 11 · cart/account noindex · redirects شرایط-اقساط/خرید-اقساطی · hub links on شرایط‌خرید",
+
     "GSC live 2026-11-25 — 6.99K کلیک · 120K نمایش · CTR 5.8% · pos 7.8 · Indexed 167 / Not 86",
     "Audit sync 2026-11-22 16:34 — 17 files",
     "Workplan sync 2026-10-17 13:09 — ۲۰ ایجنت + فاز ۱",
@@ -3230,11 +3232,11 @@ window.BABAEI_SEO = {
   },
   "seoSummary": {
     "title": "خلاصه SEO",
-    "updatedAt": "2026-11-25",
-    "updatedAtFa": "۲۰۲۶/۱۱/۲۵",
-    "gscExport": "2026-10-28",
+    "updatedAt": "2026-12-05",
+    "updatedAtFa": "۲۰۲۶/۱۲/۰۵",
+    "gscExport": "2026-12-05",
     "range": "Last 3 months · Web · کل دامنه",
-    "verdict": "GSC live ۲۵/۱۱: ۶٫۹۹K کلیک · ۱۲۰K نمایش · CTR ۵٫۸٪ · پوز ۷٫۸ · Indexed ۱۶۷ / Not ۸۶. فرصت CTR: دم‌قسط و شوکا.",
+    "verdict": "GSC ۰۵/۱۲ Coverage: Indexed ۱۸۲ / Not ۷۵ (Discovered-CNI ۴۹ Started، CNI ۱۴ Failed، redirect ۶، noindex ۵، ۴۰۴ ۱). Product snippets Invalid ۱۱ — روی لایو Product LD بدون قیمت حذف شده؛ Validate شروع شود. cart/my-account → noindex. ریدایرکت /شرایط-اقساط و /خرید-اقساطی. لینک داخلی روی شرایط‌خرید لایو.",
     "healthScore": 76,
     "status": "خوب · قابل بهینه‌سازی",
     "gsc": {
@@ -3272,6 +3274,37 @@ window.BABAEI_SEO = {
       "WoW کلیک منفی با ایمپرشن مثبت = اسنیپت/قصد جستجو ناهماهنگ"
     ],
     "tasks": [
+      {
+        "id": "gsc-20261205-product-snippets",
+        "priority": "critical",
+        "area": "GSC Product snippets",
+        "text": "Product snippets Invalid ۱۱ (missing offers/review) — LD بدون قیمت روی لایو صفر؛ Validate Fix در GSC",
+        "canAuto": false,
+        "agent": "seo-google",
+        "done": true,
+        "status": "done",
+        "note": "RM product snippet off · sample PDPs بدون Product node"
+      },
+      {
+        "id": "gsc-20261205-noindex-cart",
+        "priority": "high",
+        "area": "GSC Indexing",
+        "text": "noindex برای cart/my-account + ریدایرکت شرایط-اقساط و خرید-اقساطی",
+        "canAuto": true,
+        "agent": "seo-technical",
+        "done": true,
+        "status": "done"
+      },
+      {
+        "id": "gsc-20261205-cni-links",
+        "priority": "high",
+        "area": "CNI / لینک داخلی",
+        "text": "لینک داخلی هاب شرایط‌خرید به دسته/شوکا/لیفان؛ Discovered-CNI ۴۹ Started",
+        "canAuto": true,
+        "agent": "seo-content",
+        "done": true,
+        "status": "done"
+      },
       {
         "id": "seo-ctr-damghest",
         "priority": "critical",

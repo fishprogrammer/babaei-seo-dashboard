@@ -1,7 +1,6 @@
 {
-  "ok": true,
-  "mode": "static",
-  "generated_at": "2026-10-28T14:19:05+03:30",
+  "updatedAt": "2026-11-22T16:34:03+03:30",
+  "source": "E:\\12-baradarane-babaei\\claude-seo\\claude-seo\\baradaranebabaei.ir-audit",
   "findings": [
     "ACTION-PLAN.md",
     "audit-data.json",
@@ -26,7 +25,10 @@
     "findings/technical-live-probe.json",
     "findings/technical.md"
   ],
-  "summary": {
-    "health_score": 76
-  }
+  "summaryKeys": [
+    "summary",
+    "categories",
+    "action_plan",
+    "artifacts"
+  ]
 }

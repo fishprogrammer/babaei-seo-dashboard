@@ -1,0 +1,135 @@
+{
+  "base": "https://baradaranebabaei.ir",
+  "ok": true,
+  "accountPageId": 1762,
+  "noindexSet": [
+    {
+      "id": 1760,
+      "ok": true,
+      "raw": {
+        "ok": true,
+        "id": 1760,
+        "changed": [
+          "rank_math_robots"
+        ],
+        "rank_math": {
+          "title": "",
+          "description": "",
+          "focus_keyword": "",
+          "robots": [
+            "noindex",
+            "nofollow"
+          ],
+          "score": ""
+        }
+      }
+    },
+    {
+      "id": 1762,
+      "ok": true,
+      "raw": {
+        "ok": true,
+        "id": 1762,
+        "changed": [
+          "rank_math_robots"
+        ],
+        "rank_math": {
+          "title": "",
+          "description": "",
+          "focus_keyword": "",
+          "robots": [
+            "noindex",
+            "nofollow"
+          ],
+          "score": ""
+        }
+      }
+    }
+  ],
+  "redirectsCreated": [
+    {
+      "ok": true,
+      "id": 0,
+      "method": "bridge_map",
+      "source": "/شرایط-اقساط/",
+      "destination": "https://baradaranebabaei.ir/%d8%b4%d8%b1%d8%a7%db%8c%d8%b7-%d8%ae%d8%b1%db%8c%d8%af/"
+    },
+    {
+      "ok": true,
+      "id": 0,
+      "method": "bridge_map",
+      "source": "/شرایط-اقساط",
+      "destination": "https://baradaranebabaei.ir/%d8%b4%d8%b1%d8%a7%db%8c%d8%b7-%d8%ae%d8%b1%db%8c%d8%af/"
+    },
+    {
+      "ok": true,
+      "id": 0,
+      "method": "bridge_map",
+      "source": "/خرید-اقساطی/",
+      "destination": "https://baradaranebabaei.ir/installment-sale/"
+    },
+    {
+      "ok": true,
+      "id": 0,
+      "method": "bridge_map",
+      "source": "/خرید-اقساطی",
+      "destination": "https://baradaranebabaei.ir/installment-sale/"
+    }
+  ],
+  "hubUpdated": [
+    {
+      "id": 698,
+      "ok": true
+    },
+    {
+      "id": 4008,
+      "ok": true
+    },
+    {
+      "id": 7,
+      "ok": true
+    }
+  ],
+  "purge": {
+    "ok": true,
+    "message": null,
+    "error": null
+  },
+  "verify": [
+    {
+      "url": "https://baradaranebabaei.ir/cart/",
+      "status": 200,
+      "location": "https://baradaranebabaei.ir/cart/",
+      "robots": "nofollow, noindex",
+      "hasHubLinks": false
+    },
+    {
+      "url": "https://baradaranebabaei.ir/my-account/",
+      "status": 200,
+      "location": "https://baradaranebabaei.ir/my-account/",
+      "robots": "nofollow, noindex",
+      "hasHubLinks": false
+    },
+    {
+      "url": "https://baradaranebabaei.ir/شرایط-اقساط/",
+      "status": 301,
+      "location": "https://baradaranebabaei.ir/%d8%b4%d8%b1%d8%a7%db%8c%d8%b7-%d8%ae%d8%b1%db%8c%d8%af/",
+      "robots": "",
+      "hasHubLinks": false
+    },
+    {
+      "url": "https://baradaranebabaei.ir/خرید-اقساطی/",
+      "status": 301,
+      "location": "https://baradaranebabaei.ir/installment-sale/",
+      "robots": "",
+      "hasHubLinks": false
+    },
+    {
+      "url": "https://baradaranebabaei.ir/installment-sale/",
+      "status": 200,
+      "location": "https://baradaranebabaei.ir/installment-sale/",
+      "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "hasHubLinks": false
+    }
+  ]
+}

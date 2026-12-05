@@ -1,6 +1,6 @@
 # FULL AUDIT REPORT — https://baradaranebabaei.ir/
 
-**Date:** 2026-10-28  
+**Date:** 2026-11-22  
 **Health score:** 76/100  
 **Business type:** Local ecommerce store — motorcycle & bicycle retail + installment (Isfahan)
 
@@ -18,5 +18,5 @@
 
 ## GSC baseline
 
-- Export: 2026-10-28 (Last 3 months)
-- Clicks: 4312 · Impressions: 68620 · CTR: 0.0628 · Pos: 7.34
+- Export: 2026-11-22 (Last 3 months)
+- Clicks: 6572 · Impressions: 112755 · CTR: 0.0583 · Pos: 7.78

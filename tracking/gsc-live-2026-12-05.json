@@ -1,0 +1,300 @@
+{
+  "property": "https://baradaranebabaei.ir/",
+  "exportedAt": "2026-12-05",
+  "ingestedAt": "2026-12-05T16:21:44.033322+03:30",
+  "sources": {
+    "coverage": "https___baradaranebabaei.ir_-Coverage-2026-12-05.xlsx",
+    "product": "https___baradaranebabaei.ir_-Product snippets-2026-12-05.xlsx",
+    "links": "https___baradaranebabaei.ir_-Latest links-2026-12-05.xlsx"
+  },
+  "coverage": {
+    "lastRowWithCounts": [
+      "2026-11-30",
+      75.0,
+      182.0,
+      2181.0
+    ],
+    "finalChartRow": [
+      "2026-11-30",
+      75.0,
+      182.0,
+      2181.0
+    ],
+    "indexed": 182,
+    "notIndexed": 75,
+    "reasons": [
+      {
+        "reason": "Page with redirect",
+        "source": "Website",
+        "validation": "Failed",
+        "pages": 6
+      },
+      {
+        "reason": "Crawled - currently not indexed",
+        "source": "Google systems",
+        "validation": "Failed",
+        "pages": 14
+      },
+      {
+        "reason": "Excluded by ‘noindex’ tag",
+        "source": "Website",
+        "validation": "Not Started",
+        "pages": 5
+      },
+      {
+        "reason": "Not found (404)",
+        "source": "Website",
+        "validation": "Started",
+        "pages": 1
+      },
+      {
+        "reason": "Discovered - currently not indexed",
+        "source": "Google systems",
+        "validation": "Started",
+        "pages": 49
+      },
+      {
+        "reason": "Blocked due to other 4xx issue",
+        "source": "Website",
+        "validation": "Passed",
+        "pages": 0
+      },
+      {
+        "reason": "Blocked by robots.txt",
+        "source": "Website",
+        "validation": "Passed",
+        "pages": 0
+      }
+    ],
+    "totals": {
+      "notIndexedSum": 75
+    }
+  },
+  "productSnippets": {
+    "lastRowWithCounts": [
+      "2026-12-04",
+      11.0,
+      0.0,
+      ""
+    ],
+    "finalChartRow": [
+      "2026-12-04",
+      11.0,
+      0.0,
+      ""
+    ],
+    "invalid": 11,
+    "valid": 0,
+    "issues": [
+      {
+        "issue": "Either \"offers\", \"review\", or \"aggregateRating\" should be specified",
+        "validation": "Not Started",
+        "items": 11,
+        "severity": "critical"
+      },
+      {
+        "issue": "Either \"price\" or \"priceSpecification.price\" should be specified (in \"offers\")",
+        "validation": "N/A",
+        "items": 0,
+        "severity": "critical"
+      },
+      {
+        "issue": "Invalid ISO 4217 currency code (in \"offers\")",
+        "validation": "N/A",
+        "items": 0,
+        "severity": "noncritical"
+      },
+      {
+        "issue": "Missing field \"aggregateRating\"",
+        "validation": "N/A",
+        "items": 0,
+        "severity": "noncritical"
+      },
+      {
+        "issue": "Missing field \"review\"",
+        "validation": "N/A",
+        "items": 0,
+        "severity": "noncritical"
+      }
+    ]
+  },
+  "latestLinks": {
+    "count": 119,
+    "topDomains": [
+      [
+        "eitaa.com",
+        87
+      ],
+      [
+        "telegram.me",
+        13
+      ],
+      [
+        "t.me",
+        9
+      ],
+      [
+        "kojabehtarast.com",
+        2
+      ],
+      [
+        "markaztamas.com",
+        2
+      ],
+      [
+        "118iran.ir",
+        2
+      ],
+      [
+        "tttttt.me",
+        1
+      ],
+      [
+        "irangaah.ir",
+        1
+      ],
+      [
+        "shf.mui.ac.ir",
+        1
+      ],
+      [
+        "yandex.ru",
+        1
+      ]
+    ],
+    "sample": [
+      {
+        "url": "https://tttttt.me/s/tavonifoolad_bazar",
+        "lastCrawled": "2026-11-14 00:00:00"
+      },
+      {
+        "url": "https://eitaa.com/FooladShahr24/11804",
+        "lastCrawled": "2026-11-13 00:00:00"
+      },
+      {
+        "url": "https://kojabehtarast.com/esfahan/installment-motorcycle-centers-isfahan/",
+        "lastCrawled": "2026-11-10 00:00:00"
+      },
+      {
+        "url": "https://eitaa.com/aminhospitaal?before=3281",
+        "lastCrawled": "2026-11-08 00:00:00"
+      },
+      {
+        "url": "https://kojabehtarast.com/esfahan/best-bicycle-shop-isfahan/",
+        "lastCrawled": "2026-11-05 00:00:00"
+      },
+      {
+        "url": "https://eitaa.com/Br_babaei?after=1349&q",
+        "lastCrawled": "2026-11-04 00:00:00"
+      },
+      {
+        "url": "https://eitaa.com/Br_babaei?after=1425",
+        "lastCrawled": "2026-11-04 00:00:00"
+      },
+      {
+        "url": "https://t.me/s/tavonifoolad_bazar?before=1441",
+        "lastCrawled": "2026-11-03 00:00:00"
+      },
+      {
+        "url": "https://eitaa.com/Br_babaei/1396",
+        "lastCrawled": "2026-11-02 00:00:00"
+      },
+      {
+        "url": "https://eitaa.com/refahinews?before=327",
+        "lastCrawled": "2026-11-02 00:00:00"
+      },
+      {
+        "url": "https://eitaa.com/br_babaei?after=1498&q",
+        "lastCrawled": "2026-11-01 00:00:00"
+      },
+      {
+        "url": "https://eitaa.com/tamin_gharazi?after=8677",
+        "lastCrawled": "2026-11-01 00:00:00"
+      },
+      {
+        "url": "https://eitaa.com/refahinews?before=374",
+        "lastCrawled": "2026-10-31 00:00:00"
+      },
+      {
+        "url": "https://eitaa.com/FooladShahr24?before=11777&q",
+        "lastCrawled": "2026-10-28 00:00:00"
+      },
+      {
+        "url": "https://eitaa.com/br_babaei?after=1557&q",
+        "lastCrawled": "2026-10-27 00:00:00"
+      },
+      {
+        "url": "https://eitaa.com/br_babaei?after=1562&q",
+        "lastCrawled": "2026-10-27 00:00:00"
+      },
+      {
+        "url": "https://eitaa.com/FooladShahr24?before=11799&q",
+        "lastCrawled": "2026-10-25 00:00:00"
+      },
+      {
+        "url": "https://eitaa.com/Br_babaei?after=1376",
+        "lastCrawled": "2026-10-23 00:00:00"
+      },
+      {
+        "url": "https://eitaa.com/br_babaei/?q=%23baradarane_babaei",
+        "lastCrawled": "2026-10-22 00:00:00"
+      },
+      {
+        "url": "https://eitaa.com/refahinews/307",
+        "lastCrawled": "2026-10-22 00:00:00"
+      },
+      {
+        "url": "https://eitaa.com/Br_babaei/?q=%23%D8%A7%D8%B3%D8%A8%D8%A7%D8%A8%D8%A8%D8%A7%D8%B2%DB%8C",
+        "lastCrawled": "2026-10-21 00:00:00"
+      },
+      {
+        "url": "https://eitaa.com/Br_babaei?after=1300",
+        "lastCrawled": "2026-10-21 00:00:00"
+      },
+      {
+        "url": "https://eitaa.com/Br_babaei?after=1341",
+        "lastCrawled": "2026-10-21 00:00:00"
+      },
+      {
+        "url": "https://eitaa.com/FooladShahr24?after=11746",
+        "lastCrawled": "2026-10-18 00:00:00"
+      },
+      {
+        "url": "https://eitaa.com/s/FooladShahr24/11776?embed=1&mode=eme",
+        "lastCrawled": "2026-10-18 00:00:00"
+      }
+    ]
+  },
+  "priorities": [
+    {
+      "id": "product-snippets-offers",
+      "text": "Product snippets Invalid: missing offers/review/aggregateRating",
+      "items": 11,
+      "priority": "critical"
+    },
+    {
+      "id": "discovered-cni",
+      "text": "Discovered - currently not indexed",
+      "pages": 49,
+      "priority": "high"
+    },
+    {
+      "id": "cni",
+      "text": "Crawled - currently not indexed",
+      "pages": 14,
+      "priority": "high"
+    },
+    {
+      "id": "redirects",
+      "text": "Page with redirect",
+      "pages": 6,
+      "priority": "medium"
+    },
+    {
+      "id": "noindex",
+      "text": "Excluded by noindex",
+      "pages": 5,
+      "priority": "medium"
+    }
+  ]
+}
