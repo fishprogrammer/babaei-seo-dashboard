@@ -3236,7 +3236,7 @@ window.BABAEI_SEO = {
     "updatedAtFa": "۲۰۲۶/۱۲/۰۵",
     "gscExport": "2026-12-05",
     "range": "Last 3 months · Web · کل دامنه",
-    "verdict": "GSC ۰۵/۱۲ Coverage: Indexed ۱۸۲ / Not ۷۵ (Discovered-CNI ۴۹ Started، CNI ۱۴ Failed، redirect ۶، noindex ۵، ۴۰۴ ۱). Product snippets Invalid ۱۱ — روی لایو Product LD بدون قیمت حذف شده؛ Validate شروع شود. cart/my-account → noindex. ریدایرکت /شرایط-اقساط و /خرید-اقساطی. لینک داخلی روی شرایط‌خرید لایو.",
+    "verdict": "GSC ۰۵/۱۲ Coverage: Indexed ۱۸۲ / Not ۷۵. Product snippets Invalid ۱۱ از آرشیو برند بود → remove_product_brand_snippet_data=on (لایو Product node=۰). cart/my-account noindex · ریدایرکت شرایط-اقساط/خرید-اقساطی · لینک داخلی شرایط‌خرید.",
     "healthScore": 76,
     "status": "خوب · قابل بهینه‌سازی",
     "gsc": {
@@ -3278,12 +3278,12 @@ window.BABAEI_SEO = {
         "id": "gsc-20261205-product-snippets",
         "priority": "critical",
         "area": "GSC Product snippets",
-        "text": "Product snippets Invalid ۱۱ (missing offers/review) — LD بدون قیمت روی لایو صفر؛ Validate Fix در GSC",
-        "canAuto": false,
-        "agent": "seo-google",
+        "text": "Product snippets Invalid ۱۱ — آرشیو /برند/؛ snippet برند خاموش شد",
+        "canAuto": true,
+        "agent": "seo-technical",
         "done": true,
         "status": "done",
-        "note": "RM product snippet off · sample PDPs بدون Product node"
+        "note": "remove_product_brand_snippet_data=on · brand archives Product node=0 · Validate Fix را دوباره بزنید"
       },
       {
         "id": "gsc-20261205-noindex-cart",
